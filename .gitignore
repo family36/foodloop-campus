@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.vercel/
+*.local
+BUILD_PROMPT.md
+ASTRA_BUILD_REPORT.md
